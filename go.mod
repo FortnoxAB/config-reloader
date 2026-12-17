@@ -1,12 +1,12 @@
 module github.com/fortnoxab/config-reloader
 
-go 1.21
+go 1.26.0
 
 require (
-	github.com/fsnotify/fsnotify v1.6.0
+	github.com/fsnotify/fsnotify v1.10.1
 	github.com/jonaz/gograce v0.5.0
 	github.com/koding/multiconfig v0.0.0-20171124222453-69c27309b2d7
-	golang.org/x/sys v0.3.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
