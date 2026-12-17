@@ -2,6 +2,8 @@ module github.com/fortnoxab/config-reloader
 
 go 1.26.0
 
+toolchain go1.27.5
+
 require (
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/jonaz/gograce v0.5.0
